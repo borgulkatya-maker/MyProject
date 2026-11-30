@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "Корм для кошек",
+    "price": 890,
+    "category": "food",
+    "pet": "cat"
+  },
+  {
+    "id": 2,
+    "title": "Корм для собак",
+    "price": 1090,
+    "category": "food",
+    "pet": "dog"
+  },
+  {
+    "id": 3,
+    "title": "Игрушка для кошек",
+    "price": 490,
+    "category": "toys",
+    "pet": "cat"
+  },
+  {
+    "id": 4,
+    "title": "Лежанка для собак",
+    "price": 1990,
+    "category": "accessories",
+    "pet": "dog"
+  }
+]
